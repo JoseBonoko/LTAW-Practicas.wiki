@@ -1,5 +1,6 @@
 # Bienvenidos a mi wiki de LTAW
 
+![](https://github.com/JoseBonoko/LTAW-Practicas/blob/main/P0/wiki/portada.jpg)
 
 ## Índice  
 * [CV](#CV)  
