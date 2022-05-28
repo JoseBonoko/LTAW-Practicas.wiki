@@ -1,10 +1,10 @@
 # Práctica 1: Tienda básica
 
 ## Índice
-* [Documentación técnica](#Documentación técnica)  
-  * [Back End| servidor web](#Back End)  
-  * [Front End| navegador](#Front End)  
-* [Manual de usuario](#Manual de usuario) 
+* [Documentación técnica](#Documentación-técnica)  
+  * [Back End| servidor web](#Back-End)  
+  * [Front End| navegador](#Front-End)  
+* [Manual de usuario](#Manual-de-usuario) 
 * [Enlaces](#Enlaces) 
 * [Licencia](#Licencia)  
 
