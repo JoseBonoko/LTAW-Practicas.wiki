@@ -23,7 +23,7 @@ Se crea un servidor web utilizando nodejs, situado en el archivo tienda.js, con 
 ### Front End
 Esta no es ni más ni menos que una tienda de zapatillas, donde todo aquel apasionado de la moda se podrás sentir identificado.
 Nos encontramos en la página principal con un menú donde hay una serie de enlaces a diferentes páginas html (Página principal, Contacto, Conócenos...)
-Esta página principal nos muestra tres clases de productos (High Tops, Low Tops, Specials), las cuales incorporan cada una diferentes enlaces al producto especifico que se muestra. Se utilizan ficheros **html **para mostrar cada una de las páginas y enlaces y **css** para dotar estas páginas del mejor estilo posible. En el momento en el que no se encuentra una de las páginas buscadas nos aparece una página de error (error.html).
+Esta página principal nos muestra tres clases de productos (High Tops, Low Tops, Specials), las cuales incorporan cada una diferentes enlaces al producto especifico que se muestra. Se utilizan ficheros **html ** para mostrar cada una de las páginas y enlaces y **css** para dotar estas páginas del mejor estilo posible. En el momento en el que no se encuentra una de las páginas buscadas nos aparece una página de error (error.html).
 
 ## Manual de usuario
  En este apartado se explica cómo se hace para arrancar, parar, configurar o modificar la tienda desde node:
