@@ -2,8 +2,8 @@
 
 ## Índice
 * [Documentación técnica](#Documentación-técnica)  
-  * [Back End| servidor web](#Back-End)  
-  * [Front End| navegador](#Front-End)  
+  * [Back End | servidor web](#Back-End)  
+  * [Front End | navegador](#Front-End)  
 * [Manual de usuario](#Manual-de-usuario) 
 * [Enlaces](#Enlaces) 
 * [Licencia](#Licencia)  
@@ -13,11 +13,11 @@ El objetivo de esta práctica es crear una tienda on-line con las funcionalidade
 
 * ### Back End
 Se crea un servidor web utilizando nodejs, situado en el archivo tienda.js, con las siguientes características:
-- **Puerto** de escucha: 9090
-- **Módulos** utilizados: url, http, fs.
-- Creación del servidor: **http.createServer(function(req, res){}**. Tiene función de retrollamada, donde req es la solicitud y res la respuesta.
-- Se analiza el recurso que el cliente solicita y según su extensión se realiza una acción un otra.
-- Además, usando **res.writeHead()**, se envía en la cabecera de los mensajes de las respuestas un mensaje de 200 OK si la página es encontrada, o de 404 NOT FOUND si no lo es, además de su correspondiente fichero html en cada caso.
+  * **Puerto** de escucha: 9090
+  * **Módulos** utilizados: url, http, fs.
+  * Creación del servidor: **http.createServer(function(req, res){}**. Tiene función de retrollamada, donde req es la solicitud y res la respuesta.
+  * Se analiza el recurso que el cliente solicita y según su extensión se realiza una acción un otra.
+  * Además, usando **res.writeHead()**, se envía en la cabecera de los mensajes de las respuestas un mensaje de 200 OK si la página es encontrada, o de 404 NOT FOUND si no lo es, además de su correspondiente fichero html en cada caso.
 - Se activa el servidor creado, escuchando en el puerto definido, con **server.listen(PUERTO)**.
 
 * ### Front End
