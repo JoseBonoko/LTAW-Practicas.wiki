@@ -11,7 +11,7 @@
 ## Documentación técnica
 El objetivo de esta práctica es crear una tienda on-line con las funcionalidades básicas, apoyado en la creación tanto de un servidor web (back-end) como en la presentación al usuario (front-end).
 
-* ### Back End
+### Back End
 Se crea un servidor web utilizando nodejs, situado en el archivo tienda.js, con las siguientes características:
   * **Puerto** de escucha: 9090
   * **Módulos** utilizados: url, http, fs.
@@ -20,7 +20,7 @@ Se crea un servidor web utilizando nodejs, situado en el archivo tienda.js, con 
   * Además, usando **res.writeHead()**, se envía en la cabecera de los mensajes de las respuestas un mensaje de 200 OK si la página es encontrada, o de 404 NOT FOUND si no lo es, además de su correspondiente fichero html en cada caso.
 - Se activa el servidor creado, escuchando en el puerto definido, con **server.listen(PUERTO)**.
 
-* ### Front End
+### Front End
 Esta no es ni más ni menos que una tienda de zapatillas, donde todo aquel apasionado de la moda se podrás sentir identificado.
 Nos encontramos en la página principal con un menú donde hay una serie de enlaces a diferentes páginas html (Página principal, Contacto, Conócenos...)
 Esta página principal nos muestra tres clases de productos (High Tops, Low Tops, Specials), las cuales incorporan cada una diferentes enlaces al producto especifico que se muestra. Se utilizan ficheros **html **para mostrar cada una de las páginas y enlaces y **css** para dotar estas páginas del mejor estilo posible. En el momento en el que no se encuentra una de las páginas buscadas nos aparece una página de error (error.html).
