@@ -1,6 +1,6 @@
 # Práctica 1: Tienda básica
 
-* Índice
+## Índice
 * [Documentación técnica](#Documentación técnica)  
   * [Back End| servidor web](#Back End)  
   * [Front End| navegador](#Front End)  
